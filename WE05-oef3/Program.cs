@@ -8,13 +8,14 @@ namespace WE05_oef3
     {
         static void Main(string[] args)
         {
-            var producten = new List<Product> {
-                new Product{Naam= "Playstation 4", ProductCode="PS4", Prijs = 399.9M, Categorie = "GAMES"},
-                new Product{Naam= "XBOX ONE", ProductCode="XB1", Prijs = 500M, Categorie = "GAMES"},
-                new Product{Naam= "The Last of Us II", ProductCode="LAST2", Prijs = 60M, Categorie = "GAMES"},
-                new Product{Naam= "SONY Bravia 4K", ProductCode="SB_4K", Prijs = 4000M, Categorie = "TV"},
-                new Product{Naam= "SONY Bravia V273", ProductCode="SB_V273", Prijs = 400M, Categorie = "TV"},
-            };
+            List<Product> producten =
+            [
+                new() {Naam= "Playstation 5", ProductCode="PS5", Prijs = 599.9M, Categorie = "GAMES"},
+                new() {Naam= "Xbox Series X", ProductCode="XB1", Prijs = 500M, Categorie = "GAMES"},
+                new() {Naam= "Substantial Misappropriation Automobile VI", ProductCode="GTAVI", Prijs = 100M, Categorie = "GAMES"},
+                new() {Naam= "SONY Bravia 4K", ProductCode="SB_4K", Prijs = 4000M, Categorie = "TV"},
+                new() {Naam= "SONY Bravia V273", ProductCode="SB_V273", Prijs = 400M, Categorie = "TV"},
+            ];
 
             MethodSyntax(producten);
             DrawLine();
